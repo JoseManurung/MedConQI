@@ -13,7 +13,7 @@
 [![Stack](https://img.shields.io/badge/Stack-MERN%20%2B%20FastAPI-0ea5e9)](#architecture-overview)
 [![Node](https://img.shields.io/badge/Node.js-20.x-339933?logo=node.js&logoColor=white)](Backend/package.json)
 [![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](ML-Service/requirements.txt)
-[![Database](https://img.shields.io/badge/Database-MongoDB-47A248?logo=mongodb&logoColor=white)](#setup--running-all-3-services-concurrently)
+[![Database](https://img.shields.io/badge/Database-MongoDB-47A248?logo=mongodb&logoColor=white)](docker-compose.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?logo=github&logoColor=black)](LICENSE)
 
 </div>
