@@ -16,6 +16,8 @@
 [![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](ML-Service/requirements.txt)
 [![Database](https://img.shields.io/badge/Database-MongoDB-47A248?logo=mongodb&logoColor=white)](docker-compose.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?logo=github&logoColor=black)](LICENSE)
+[![Release](https://img.shields.io/badge/Release-v1.0.3-red?logo=github&logoColor=white)]()
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21870889-brightgreen?logo=zenodo&logoColor=white)]()
 
 <!-- Badge Section -->
 [![Duration](https://img.shields.io/badge/Duration-Dec%2008%20--%20Dec%2025%202026-brown?style=flat&logo=googlecalendar&logoColor=pink)](https://github.com/JoseManurung/MedConQI)
