@@ -11,12 +11,12 @@
 
 <!-- Badge Section -->
 [![Languages](https://img.shields.io/badge/Languages-JavaScript%2090.4%25%20%26%20Python%208.6%25-blue?logo=github)](https://github.com/JoseManurung/MedConQI/search?l=javascript)
-[![Stack](https://img.shields.io/badge/Stack-MERN%20%2B%20FastAPI-0ea5e9)](#1-project-overview)
+[![Stack](https://img.shields.io/badge/Stack-MERN%20%2B%20FastAPI-0ea5e9?logo=react&logoColor=white)](#1-project-overview)
 [![Node](https://img.shields.io/badge/Node.js-20.x-339933?logo=node.js&logoColor=white)](Backend/package.json)
 [![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](ML-Service/requirements.txt)
 [![Database](https://img.shields.io/badge/Database-MongoDB-47A248?logo=mongodb&logoColor=white)](docker-compose.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?logo=github&logoColor=black)](LICENSE)
-[![Release](https://img.shields.io/badge/Release-v1.0.3-red?logo=github&logoColor=white)]()
+[![Release](https://img.shields.io/badge/Release-v1.0.0-red?logo=github&logoColor=white)]()
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21870889-brightgreen?logo=zenodo&logoColor=white)]()
 
 <!-- Badge Section -->
