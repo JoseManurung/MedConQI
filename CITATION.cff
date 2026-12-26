@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software or clinical workflow platform in your research, please cite it as below."
+type: software
+title: "MedConQI: Medical Connect Queue Intelligence"
+authors:
+  - family-names: "Manurung"
+    given-names: "Yosia Jose Rasdiva"
+    orcid: "https://orcid.org/0009-0001-8237-959X"
+version: "1.0.0"
+date-released: "2026-12-27"
+license: MIT
+repository-code: "https://github.com/JoseManurung/MedConQI"
+url: "https://github.com/JoseManurung/MedConQI"
+keywords:
+  - healthcare
+  - biomedical-informatics
+  - mern-stack
+  - fastapi
+  - artificial-intelligence
+  - machine-learning
+  - hl7-fhir
+  - clinical-triage
+  - shap
+  - data-governance
