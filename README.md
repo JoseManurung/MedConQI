@@ -38,9 +38,10 @@ MedConQI/
 ├── Frontend/          # React (Vite) + Bootstrap 5 + Material UI + EN/ID i18n + Dark/Light Mode
 ├── ML-Service/        # Python FastAPI: cNLP-to-FHIR R4, Red-Flag Triage & XGBoost/SHAP
 ├── .gitignore         # Excludes .env, node_modules, venv, and sensitive local artifacts
-├── docker-compose.yml # Containerized stack (MongoDB, ML-Service, Backend, Frontend/Nginx)
+├── CITATION.cff       # Academic citation metadata for the repository and DOI
 ├── LICENSE            # MIT open-source licensing agreement
-└── README.md          # Project documentation and execution guide
+├── README.md          # Project documentation and execution guide
+└── docker-compose.yml # Containerized stack (MongoDB, ML-Service, Backend, Frontend/Nginx)
 ```
 
 ---
