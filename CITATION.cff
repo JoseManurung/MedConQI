@@ -22,3 +22,10 @@ keywords:
   - clinical-triage
   - shap
   - data-governance
+doi: "10.5281/zenodo.25670883"
+publisher:
+  name: "Zenodo"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25670883"
+    description: "Version DOI for MedConQI v1.0.0"
