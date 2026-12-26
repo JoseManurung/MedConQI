@@ -1,0 +1,112 @@
+{
+  "biomarkers": [
+    {
+      "name": "HbA1c",
+      "aliases": ["hba1c", "hemoglobin a1c", "glycated hemoglobin", "a1c"],
+      "loinc_code": "4548-4",
+      "loinc_display": "Hemoglobin A1c/Hemoglobin.total in Blood",
+      "unit": "%",
+      "ref_low": 4.0,
+      "ref_high": 5.6,
+      "prediabetes_high": 6.4,
+      "specialty": "Endocrinology"
+    },
+    {
+      "name": "EGFR",
+      "aliases": ["egfr", "epidermal growth factor receptor", "egfr mutation"],
+      "loinc_code": "21667-1",
+      "loinc_display": "EGFR gene mutations found [Identifier] in Blood or Tissue by Molecular genetics method",
+      "unit": "status",
+      "qualitative": true,
+      "specialty": "Oncology"
+    },
+    {
+      "name": "HER2",
+      "aliases": ["her2", "her-2", "erbb2", "her2/neu"],
+      "loinc_code": "48676-1",
+      "loinc_display": "HER2 [Interpretation] in Tissue",
+      "unit": "status",
+      "qualitative": true,
+      "specialty": "Oncology"
+    },
+    {
+      "name": "BRCA1/2",
+      "aliases": ["brca1/2", "brca1", "brca2", "brca"],
+      "loinc_code": "59041-4",
+      "loinc_display": "BRCA1 and BRCA2 gene analysis in Blood or Tissue",
+      "unit": "status",
+      "qualitative": true,
+      "specialty": "Oncology"
+    },
+    {
+      "name": "Fasting Glucose",
+      "aliases": ["fasting glucose", "glucose", "gula darah puasa", "gdp", "fbs", "blood sugar"],
+      "loinc_code": "1558-6",
+      "loinc_display": "Fasting glucose [Mass/volume] in Serum or Plasma",
+      "unit": "mg/dL",
+      "ref_low": 70.0,
+      "ref_high": 99.0,
+      "specialty": "Endocrinology"
+    },
+    {
+      "name": "Troponin I",
+      "aliases": ["troponin i", "troponin", "hs-troponin", "ctni"],
+      "loinc_code": "10839-9",
+      "loinc_display": "Troponin I.cardiac [Mass/volume] in Serum or Plasma",
+      "unit": "ng/mL",
+      "ref_low": 0.0,
+      "ref_high": 0.04,
+      "specialty": "Cardiology"
+    },
+    {
+      "name": "LDL Cholesterol",
+      "aliases": ["ldl", "ldl cholesterol", "ldl-c", "kolesterol ldl"],
+      "loinc_code": "13457-7",
+      "loinc_display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation",
+      "unit": "mg/dL",
+      "ref_low": 0.0,
+      "ref_high": 100.0,
+      "specialty": "Cardiology"
+    },
+    {
+      "name": "Creatinine",
+      "aliases": ["creatinine", "kreatinin", "serum creatinine"],
+      "loinc_code": "2160-0",
+      "loinc_display": "Creatinine [Mass/volume] in Serum or Plasma",
+      "unit": "mg/dL",
+      "ref_low": 0.6,
+      "ref_high": 1.3,
+      "specialty": "Internal Medicine"
+    },
+    {
+      "name": "Hemoglobin",
+      "aliases": ["hemoglobin", "hgb", "hb"],
+      "loinc_code": "718-7",
+      "loinc_display": "Hemoglobin [Mass/volume] in Blood",
+      "unit": "g/dL",
+      "ref_low": 12.0,
+      "ref_high": 17.5,
+      "specialty": "Internal Medicine"
+    },
+    {
+      "name": "CRP",
+      "aliases": ["crp", "c-reactive protein", "hs-crp"],
+      "loinc_code": "1988-5",
+      "loinc_display": "C reactive protein [Mass/volume] in Serum or Plasma",
+      "unit": "mg/L",
+      "ref_low": 0.0,
+      "ref_high": 5.0,
+      "specialty": "Internal Medicine"
+    },
+    {
+      "name": "TSH",
+      "aliases": ["tsh", "thyroid stimulating hormone"],
+      "loinc_code": "3016-3",
+      "loinc_display": "Thyrotropin [Units/volume] in Serum or Plasma",
+      "unit": "mIU/L",
+      "ref_low": 0.4,
+      "ref_high": 4.0,
+      "specialty": "Endocrinology"
+    }
+  ]
+}

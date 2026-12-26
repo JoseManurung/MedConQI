@@ -1,0 +1,41 @@
+{
+  "name": "MedConQI DevContainer (MERN + FastAPI)",
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "20"
+    },
+    "ghcr.io/devcontainers/features/python:1": {
+      "version": "3.11"
+    }
+  },
+  "forwardPorts": [5173, 8000, 8001, 27017],
+  "portsAttributes": {
+    "5173": {
+      "label": "Frontend (Vite)",
+      "onAutoForward": "openBrowser"
+    },
+    "8000": {
+      "label": "Backend API Gateway",
+      "onAutoForward": "notify"
+    },
+    "8001": {
+      "label": "ML-Service (FastAPI Docs)",
+      "onAutoForward": "notify"
+    },
+    "27017": {
+      "label": "MongoDB",
+      "onAutoForward": "silent"
+    }
+  },
+  "postCreateCommand": "cd Backend && npm install && cd ../Frontend && npm install && cd ../ML-Service && python3 -m venv .venv && .venv/bin/pip install -r requirements.txt",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "dbaeumer.vscode-eslint",
+        "ms-python.python",
+        "esbenp.prettier-vscode"
+      ]
+    }
+  }
+}
