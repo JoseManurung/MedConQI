@@ -10,7 +10,7 @@
 **Affiliation:** Biotechnology Study Program, Department of Biology, Faculty of Science and Mathematics, Diponegoro University, Semarang, Indonesia
 
 <!-- Badge Section -->
-[![Stack](https://img.shields.io/badge/Stack-MERN%20%2B%20FastAPI-0ea5e9)](#architecture-overview)
+[![Stack](https://img.shields.io/badge/Stack-MERN%20%2B%20FastAPI-0ea5e9)](#1-project-overview)
 [![Node](https://img.shields.io/badge/Node.js-20.x-339933?logo=node.js&logoColor=white)](Backend/package.json)
 [![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](ML-Service/requirements.txt)
 [![Database](https://img.shields.io/badge/Database-MongoDB-47A248?logo=mongodb&logoColor=white)](docker-compose.yml)
