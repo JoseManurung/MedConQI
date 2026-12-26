@@ -32,16 +32,16 @@
 
 ```text
 MedConQI/
-├── .devcontainer/     # GitHub Codespaces configuration (Node.js 20 & Python 3.11)
-├── Affiliation/       # Institutional branding banners
-├── Backend/           # Node.js + Express API Gateway, Mongoose, JWT, Multer & Audit Logs
-├── Frontend/          # React (Vite) + Bootstrap 5 + Material UI + EN/ID i18n + Dark/Light Mode
-├── ML-Service/        # Python FastAPI: cNLP-to-FHIR R4, Red-Flag Triage & XGBoost/SHAP
-├── .gitignore         # Excludes .env, node_modules, venv, and sensitive local artifacts
-├── CITATION.cff       # Academic citation metadata for the repository and DOI
-├── LICENSE            # MIT open-source licensing agreement
-├── README.md          # Project documentation and execution guide
-└── docker-compose.yml # Containerized stack (MongoDB, ML-Service, Backend, Frontend/Nginx)
+├── .devcontainer/      # GitHub Codespaces configuration (Node.js 20 & Python 3.11)
+├── Affiliation/        # Institutional branding banners
+├── Backend/            # Node.js + Express API Gateway, Mongoose, JWT, Multer & Audit Logs
+├── Frontend/           # React (Vite) + Bootstrap 5 + Material UI + EN/ID i18n + Dark/Light Mode
+├── ML-Service/         # Python FastAPI: cNLP-to-FHIR R4, Red-Flag Triage & XGBoost/SHAP
+├── .gitignore          # Excludes .env, node_modules, venv, and sensitive local artifacts
+├── CITATION.cff        # Academic citation metadata for the repository and DOI
+├── LICENSE             # MIT open-source licensing agreement
+├── README.md           # Project documentation and execution guide
+└── docker-compose.yml  # Containerized stack (MongoDB, ML-Service, Backend, Frontend/Nginx)
 ```
 
 ---
