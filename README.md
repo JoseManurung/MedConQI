@@ -149,9 +149,9 @@ This architecture shows that structured clinical intake and predictive queueing 
 ---
 
 ## 8. References
-> HL7 International. (2019). HL7 FHIR Release 4 (v4.0.1). https://hl7.org/fhir/R4/
+> HL7 International. (2019). HL7 FHIR Release 4 (v4.0.1). https://hl7.org/fhir/R4/.
 
-> Government of the Republic of Indonesia. (2022). Undang-Undang Republik Indonesia Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi [Law of the Republic of Indonesia Number 27 of 2022 on Personal Data Protection]. State Gazette of the Republic of Indonesia 2022, No. 196. https://peraturan.go.id/id/uu-no-27-tahun-2022
+> Government of the Republic of Indonesia. (2022). Undang-Undang Republik Indonesia Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi [Law of the Republic of Indonesia Number 27 of 2022 on Personal Data Protection]. State Gazette of the Republic of Indonesia 2022, No. 196. https://peraturan.go.id/id/uu-no-27-tahun-2022.
 
 ---
 
