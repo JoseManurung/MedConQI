@@ -39,6 +39,7 @@ MedConQI/
 ├── ML-Service/         # Python FastAPI: cNLP-to-FHIR R4, Red-Flag Triage & XGBoost/SHAP
 ├── .gitignore          # Excludes .env, node_modules, venv, and sensitive local artifacts
 ├── CITATION.cff        # Academic citation metadata for the repository and DOI
+├── CONTRIBUTING.md     # Contribution workflow, coding standards & PR guidelines
 ├── LICENSE             # MIT open-source licensing agreement
 ├── README.md           # Project documentation and execution guide
 └── docker-compose.yml  # Containerized stack (MongoDB, ML-Service, Backend, Frontend/Nginx)
