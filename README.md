@@ -90,22 +90,22 @@ flowchart LR
 - Python 3.11+
 - MongoDB (local host, MongoDB Atlas, or Docker)
 
-### 1. Clone & Configure Environment
+### 4.1. Clone & Configure Environment
 
 **macOS / Linux / Git Bash:**
 ```bash
-git clone [https://github.com/JoseManurung/MedConQI.git](https://github.com/JoseManurung/MedConQI.git) medconqi
+git clone https://github.com/JoseManurung/MedConQI.git medconqi
 cd medconqi
 
 # Copy environment templates (never commit .env files)
+cp ML-Service/.env.example ML-Service/.env
 cp Backend/.env.example Backend/.env
 cp Frontend/.env.example Frontend/.env
-cp ML-Service/.env.example ML-Service/.env
 ```
 
 **Windows PowerShell:**
 ```powershell
-git clone [https://github.com/JoseManurung/MedConQI.git](https://github.com/JoseManurung/MedConQI.git) medconqi
+git clone https://github.com/JoseManurung/MedConQI.git medconqi
 cd medconqi
 
 # Copy environment templates (never commit .env files)
@@ -114,7 +114,7 @@ Copy-Item Backend\.env.example Backend\.env
 Copy-Item Frontend\.env.example Frontend\.env
 ```
 
-### 2. Install Dependencies
+### 4.2. Install Dependencies
 
 - **ML-Service (Python virtual environment)**
   ```powershell
@@ -139,7 +139,7 @@ Copy-Item Frontend\.env.example Frontend\.env
   cd ..
   ```
 
-### 3. Run All 3 Services (3 Separate Terminals)
+### 4.3. Run All 3 Services (3 Separate Terminals)
 
 1. **ML-Service (`:8001`)**
    ```powershell
@@ -163,7 +163,7 @@ Copy-Item Frontend\.env.example Frontend\.env
 
 > **Data Safety Note:** Do not run `npm run seed` against an existing database with important test records unless you have verified the script will not overwrite them.
 
-### 4. Local Endpoints
+### 4.4. Local Endpoints
 - **ML-Service Docs:** `http://localhost:8001/docs` (`/health`)
 - **Backend Health:** `http://localhost:8000/api/health`
 - **Frontend:** `http://localhost:5173`
