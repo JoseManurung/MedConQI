@@ -209,7 +209,7 @@ This architecture shows that structured clinical intake and predictive queueing 
 ## Citation
 If you reference this architecture or codebase in academic or technical work, please cite the corresponding repository release:
 
-> Manurung, Y. J. R. (2026). MedConQI: Medical Connect Queue Intelligence (Version v1.0.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25670883.
+> Manurung, Y. J. R. (2026). MedConQI: Medical Connect Queue Intelligence (Version v1.0.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25796308.
 
 ---
 
