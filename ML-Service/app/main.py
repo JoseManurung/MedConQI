@@ -1,5 +1,5 @@
 """
-MedConQI Biomedical Informatics FastAPI Microservice (app/main.py)
+MedConQI Clinical Informatics FastAPI Microservice (app/main.py)
 ----------------------------------------------------------------
 Exposes:
   - GET  /health
@@ -21,7 +21,7 @@ from app.noshow_predictor import load_or_initialize_model, predict_noshow_with_s
 from app.triage_guardrail import evaluate_triage
 
 app = FastAPI(
-    title="MedConQI Biomedical Informatics ML-Service",
+    title="MedConQI Clinical Informatics ML-Service",
     description="Clinical NLP (HL7 FHIR R4), Deterministic Red-Flag Triage, and SHAP No-Show Prediction",
     version="1.0.0",
 )
