@@ -17,7 +17,7 @@
 [![Database](https://img.shields.io/badge/Database-MongoDB-47A248?logo=mongodb&logoColor=white)](docker-compose.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?logo=github&logoColor=black)](LICENSE)
 [![Release](https://img.shields.io/badge/Release-v1.0.1-red?logo=github&logoColor=white)](https://github.com/JoseManurung/MedConQI/releases/tag/v1.0.1)
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25670883-brightgreen?logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25670883)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25796308-brightgreen?logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25796308)
 
 <!-- Badge Section -->
 [![Duration](https://img.shields.io/badge/Duration-Dec%2008%20--%20Dec%2025,%202026-brown?style=flat&logo=googlecalendar&logoColor=pink)](https://github.com/JoseManurung/MedConQI)
