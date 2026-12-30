@@ -21,7 +21,7 @@
 
 <!-- Badge Section -->
 [![Duration](https://img.shields.io/badge/Duration-Dec%2008%20--%20Dec%2025,%202026-brown?style=flat&logo=googlecalendar&logoColor=pink)](https://github.com/JoseManurung/MedConQI)
-[![Last Update](https://img.shields.io/badge/Last%20Update-Dec%2027,%202026-orange?style=flat&logo=clockify&logoColor=yellow)](https://github.com/JoseManurung/MedConQI)
+[![Last Update](https://img.shields.io/badge/Last%20Update-Dec%2030,%202026-orange?style=flat&logo=clockify&logoColor=yellow)](https://github.com/JoseManurung/MedConQI)
 [![Last Commit](https://img.shields.io/github/last-commit/JoseManurung/MedConQI?logo=github&logoColor=black&color=purple)](https://github.com/JoseManurung/MedConQI/commits/main)
 
 </div>
