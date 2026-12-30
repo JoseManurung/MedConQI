@@ -83,32 +83,78 @@ flowchart LR
 
 ## 4. Quickstart & Local Setup (Recommended)
 
-### Prerequisites
-- Node.js (v20 recommended), Python 3.11+, and MongoDB (local host, MongoDB Atlas, or Docker).
+> **Want a one-command setup?** Skip to **Section 5 (Docker Compose)** to run all services with `docker compose up --build -d`.
 
-### Clone & Configure Environment
+### Prerequisites
+- Node.js (v20+ recommended)
+- Python 3.11+
+- MongoDB (local host, MongoDB Atlas, or Docker)
+
+### 1. Clone & Configure Environment
+
+**macOS / Linux / Git Bash:**
 ```bash
-git clone <your-repo-url> medconqi
+git clone [https://github.com/JoseManurung/MedConQI.git](https://github.com/JoseManurung/MedConQI.git) medconqi
 cd medconqi
 
-# Copy templates (never commit .env files)
+# Copy environment templates (never commit .env files)
 cp Backend/.env.example Backend/.env
 cp Frontend/.env.example Frontend/.env
+cp ML-Service/.env.example ML-Service/.env
 ```
-*(On Windows PowerShell, use `Copy-Item` instead of `cp`.)*
 
-### Run All 3 Services (3 Terminals)
+**Windows PowerShell:**
+```powershell
+git clone [https://github.com/JoseManurung/MedConQI.git](https://github.com/JoseManurung/MedConQI.git) medconqi
+cd medconqi
+
+# Copy environment templates (never commit .env files)
+Copy-Item ML-Service\.env.example ML-Service\.env
+Copy-Item Backend\.env.example Backend\.env
+Copy-Item Frontend\.env.example Frontend\.env
+```
+
+### 2. Install Dependencies
+
+- **ML-Service (Python virtual environment)**
+  ```powershell
+  cd ML-Service
+  python -m venv .venv
+  .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+  cd ..
+  ```
+  *(On macOS/Linux, use `python3 -m venv .venv` and `./.venv/bin/python -m pip install -r requirements.txt`. On Windows, if `python` is not recognized, use `py -3 -m venv .venv`.)*
+
+- **Backend**
+  ```powershell
+  cd Backend
+  npm ci
+  cd ..
+  ```
+
+- **Frontend**
+  ```powershell
+  cd Frontend
+  npm ci
+  cd ..
+  ```
+
+### 3. Run All 3 Services (3 Separate Terminals)
+
 1. **ML-Service (`:8001`)**
    ```powershell
    cd ML-Service
-   .\venv\Scripts\uvicorn.exe app.main:app --host 127.0.0.1 --port 8001 --reload
+   .\.venv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8001 --reload
    ```
+   *(On macOS/Linux, use `./.venv/bin/python -m uvicorn app.main:app --host 127.0.0.1 --port 8001 --reload`.)*
+
 2. **Backend (`:8000`) — Seed Only on Empty/Fresh DB**
    ```powershell
    cd Backend
    npm run seed   # Idempotent demo seed (3 patients, 30 specialists, sample appointments)
    npm start
    ```
+
 3. **Frontend (`:5173`)**
    ```powershell
    cd Frontend
@@ -116,6 +162,11 @@ cp Frontend/.env.example Frontend/.env
    ```
 
 > **Data Safety Note:** Do not run `npm run seed` against an existing database with important test records unless you have verified the script will not overwrite them.
+
+### 4. Local Endpoints
+- **ML-Service Docs:** `http://localhost:8001/docs` (`/health`)
+- **Backend Health:** `http://localhost:8000/api/health`
+- **Frontend:** `http://localhost:5173`
 
 ---
 
