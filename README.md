@@ -180,7 +180,7 @@ docker compose up --build -d
 docker compose exec backend npm run seed
 ```
 
-- **Endpoints:** Frontend `http://localhost:5173` · Backend Health `http://localhost:8000/api/health` · ML-Service `http://localhost:8001/docs` (`/health`).
+- **Endpoints:** ML-Service `http://localhost:8001/docs` (`/health`). Backend Health `http://localhost:8000/api/health`· Frontend `http://localhost:5173`·
 - **AVX Compatibility Note:** MongoDB 5.0+ (including `mongo:7`) requires CPU AVX support. On non-AVX hosts/VMs, `docker-compose.yml` uses `mongo:4.4` as a **local demo workaround only** (MongoDB 4.4 is end-of-life; use a supported MongoDB deployment or Atlas for production).
 - **Stop safely (keep data):** `docker compose down` *(add `-v` only to wipe volumes)*.
 - **Codespaces:** Open **Code → Codespaces → Create codespace on main**; `.devcontainer/devcontainer.json` provisions Node.js 20, Python 3.11, and port forwarding (`5173`, `8000`, `8001`, `27017`).
