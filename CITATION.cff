@@ -6,8 +6,8 @@ authors:
   - family-names: "Manurung"
     given-names: "Yosia Jose Rasdiva"
     orcid: "https://orcid.org/0009-0001-8237-959X"
-version: "1.0.0"
-date-released: "2026-12-27"
+version: "1.0.1"
+date-released: "2026-12-30"
 license: MIT
 repository-code: "https://github.com/JoseManurung/MedConQI"
 url: "https://github.com/JoseManurung/MedConQI"
@@ -28,4 +28,4 @@ publisher:
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25670883"
-    description: "Version DOI for MedConQI v1.0.0"
+    description: "Version DOI for MedConQI v1.0.1"
