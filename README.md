@@ -16,7 +16,7 @@
 [![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](ML-Service/requirements.txt)
 [![Database](https://img.shields.io/badge/Database-MongoDB-47A248?logo=mongodb&logoColor=white)](docker-compose.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?logo=github&logoColor=black)](LICENSE)
-[![Release](https://img.shields.io/badge/Release-v1.0.0-red?logo=github&logoColor=white)](https://github.com/JoseManurung/MedConQI/releases/tag/v1.0.0)
+[![Release](https://img.shields.io/badge/Release-v1.0.1-red?logo=github&logoColor=white)](https://github.com/JoseManurung/MedConQI/releases/tag/v1.0.0)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25670883-brightgreen?logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25670883)
 
 <!-- Badge Section -->
@@ -209,7 +209,7 @@ This architecture shows that structured clinical intake and predictive queueing 
 ## Citation
 If you reference this architecture or codebase in academic or technical work, please cite the corresponding repository release:
 
-> Manurung, Y. J. R. (2026). MedConQI: Medical Connect Queue Intelligence (Version v1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25670883.
+> Manurung, Y. J. R. (2026). MedConQI: Medical Connect Queue Intelligence (Version v1.0.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25670883.
 
 ---
 
