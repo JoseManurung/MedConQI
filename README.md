@@ -48,7 +48,7 @@ MedConQI/
 ---
 
 ## 1. Project Overview
-**MedConQI** is a web-based doctor booking application built as a decoupled hybrid full-stack healthcare platform. It combines a **MERN stack** (`Frontend/` + `Backend/`) with a **Python FastAPI biomedical informatics microservice** (`ML-Service/`). On the clinical side, it converts unstructured patient complaints and uploaded documents into **HL7 FHIR R4 Bundles**, enforces deterministic **Red-Flag emergency triage**, and assigns dynamic consultation slot durations (`15`, `25`, or `30` mins). It also adds **SHAP-explainable No-Show risk prediction**, a real-time **doctor rating & review system** (zero tipping, zero in-app payments), and **UU PDP No. 27/2022** data-access audit logs.
+**MedConQI** is a web-based doctor booking application built as a decoupled hybrid full-stack healthcare platform. It combines a **MERN stack** (`Frontend/` + `Backend/`) with a **Python FastAPI clinical informatics microservice** (`ML-Service/`). On the clinical side, it converts unstructured patient complaints and uploaded documents into **HL7 FHIR R4 Bundles**, enforces deterministic **Red-Flag emergency triage**, and assigns dynamic consultation slot durations (`15`, `25`, or `30` mins). It also adds **SHAP-explainable No-Show risk prediction**, a real-time **doctor rating & review system** (zero tipping, zero in-app payments), and **UU PDP No. 27/2022** data-access audit logs.
 
 ---
 
