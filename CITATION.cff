@@ -13,7 +13,7 @@ repository-code: "https://github.com/JoseManurung/MedConQI"
 url: "https://github.com/JoseManurung/MedConQI"
 keywords:
   - healthcare
-  - biomedical-informatics
+  - clinical-informatics
   - mern-stack
   - fastapi
   - artificial-intelligence
